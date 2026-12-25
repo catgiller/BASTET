@@ -114,11 +114,6 @@ print(kilit.onay_sorusu())  # Onay bekleyen işlem: mesaj_gonder {"metin": "onay
 - **Konuşma geçmişi ortasından kesilemiyor.** Uzayan geçmişi kırparken araç çağrılarını, sonuçlarını ve modelin
   düşünme bloklarını birlikte ele almak gerekiyor; yoksa API isteği reddediyor.
 
-## Lisans
-
-Copyright (c) 2026 Erva Şahin. Tüm hakları saklıdır / All rights reserved. İzinsiz kullanım, kopyalama ve dağıtım
-yasaktır; ayrıntılar [LICENSE](LICENSE) dosyasında.
-
 ---
 
 ## English summary
@@ -136,5 +131,3 @@ It contains two standalone, simplified examples with tests:
   approval. The rule is enforced in code, not in the prompt.
 - **Event queue:** a strict file-based queue that reports system events using fixed templates and never passes them to
   the language model.
-
-All rights reserved; see [LICENSE](LICENSE).
