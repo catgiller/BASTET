@@ -44,11 +44,12 @@ Aşağıdakiler Bastet'in tamamına aittir; kodları bu repoda yoktur. Durumlar 
 ## Mimari
 
 ```mermaid
-flowchart LR
+flowchart TB
     Ben([Ben]) <--> TG[Telegram]
     TG <--> B
 
     subgraph Ev["Evdeki bilgisayar"]
+        direction TB
         B[Bastet<br/>Python servisi] --> K{Onay kilidi}
         K --> A[Araçlar]
         A --> H[(Hafıza ve arşiv<br/>SQLite)]
