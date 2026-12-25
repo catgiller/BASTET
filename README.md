@@ -47,20 +47,20 @@ Aşağıdakiler Bastet'in tamamına aittir; kodları bu repoda yoktur. Durumlar 
 flowchart TB
     Ben([Ben]) <--> TG[Telegram]
     TG <--> B
+    C[Claude API] <--> B
 
     subgraph Ev["Evdeki bilgisayar"]
         direction TB
         B[Bastet<br/>Python servisi] --> K{Onay kilidi}
         K --> A[Araçlar]
-        A --> H[(Hafıza ve arşiv<br/>SQLite)]
-        A --> HA[Home Assistant]
         A --> N[n8n]
+        A --> HA[Home Assistant]
+        A --> H[(Hafıza ve arşiv<br/>SQLite)]
         O[Olay kuyruğu] -->|sabit şablon| B
     end
 
-    B <--> C[Claude API]
-    HA --> I[Işık]
-    N --> G[Takvim ve mail]
+    N -----> G[Takvim ve mail]
+    HA -----> I[Işık]
 ```
 
 - **Bastet** mesajı alır, Claude'a iletir ve Claude'un istediği araçları çalıştırır.
